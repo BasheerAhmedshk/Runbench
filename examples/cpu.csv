@@ -1,0 +1,241 @@
+configuration,prompt,trial,tokens,tps,ttft_ms,total_ms,memory_bytes,cpu_percent,vram_bytes,match,output
+FP32 · KV cache,suggest a first diagnostic step for wifi,1,16,15700.30217,0.12885,1.08424,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · KV cache,suggest a first diagnostic step for dns,1,15,20893.8462,0.14151,0.81157,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · KV cache,suggest a first diagnostic step for memory,1,16,19675.20822,0.1295,0.89188,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · KV cache,suggest a first diagnostic step for printer,1,15,20235.57827,0.10093,0.79278,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · KV cache,suggest a first diagnostic step for storage,1,16,19807.08559,0.10421,0.86152,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · KV cache,suggest a first diagnostic step for audio,1,15,18717.81309,0.11054,0.85849,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · KV cache,suggest a first diagnostic step for keyboard,1,16,19658.92422,0.12368,0.88669,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · KV cache,suggest a first diagnostic step for display,1,15,21799.43855,0.11638,0.7586,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · KV cache,suggest a first diagnostic step for login,1,15,20482.43448,0.09426,0.77777,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · KV cache,suggest a first diagnostic step for browser,1,16,22042.721,0.11168,0.79218,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · KV cache,suggest a first diagnostic step for battery,1,15,17277.33031,0.12318,0.93349,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · KV cache,suggest a first diagnostic step for updates,1,15,21372.86703,0.08758,0.74262,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · KV cache,suggest a first diagnostic step for wifi,2,16,18681.15411,0.12572,0.92867,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · KV cache,suggest a first diagnostic step for dns,2,15,21249.48892,0.11237,0.77121,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · KV cache,suggest a first diagnostic step for memory,2,16,20519.44636,0.12028,0.8513,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · KV cache,suggest a first diagnostic step for printer,2,15,17403.43,0.12303,0.92747,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · KV cache,suggest a first diagnostic step for storage,2,16,19243.07061,0.09601,0.87551,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · KV cache,suggest a first diagnostic step for audio,2,15,16745.47255,0.09293,0.92898,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · KV cache,suggest a first diagnostic step for keyboard,2,16,20121.54419,0.08964,0.83511,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · KV cache,suggest a first diagnostic step for display,2,15,15649.64688,0.10237,0.99696,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · KV cache,suggest a first diagnostic step for login,2,15,18633.50524,0.11162,0.86295,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · KV cache,suggest a first diagnostic step for browser,2,16,22592.42845,0.09362,0.75756,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · KV cache,suggest a first diagnostic step for battery,2,15,18117.18161,0.11867,0.89142,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · KV cache,suggest a first diagnostic step for updates,2,15,17583.92754,0.10176,0.89795,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · KV cache,suggest a first diagnostic step for wifi,3,16,17873.36719,0.09188,0.93112,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · KV cache,suggest a first diagnostic step for dns,3,15,16860.26618,0.11287,0.94322,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · KV cache,suggest a first diagnostic step for memory,3,16,19751.1552,0.0911,0.85055,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · KV cache,suggest a first diagnostic step for printer,3,15,20173.45933,0.09568,0.78966,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · KV cache,suggest a first diagnostic step for storage,3,16,18265.09595,0.10461,0.92585,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · KV cache,suggest a first diagnostic step for audio,3,15,20436.9903,0.10032,0.78535,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · KV cache,suggest a first diagnostic step for keyboard,3,16,22904.0897,0.10282,0.75772,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · KV cache,suggest a first diagnostic step for display,3,15,20064.47145,0.09211,0.78986,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · KV cache,suggest a first diagnostic step for login,3,15,18741.98445,0.08966,0.83665,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · KV cache,suggest a first diagnostic step for browser,3,16,15281.08603,0.11656,1.09817,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · KV cache,suggest a first diagnostic step for battery,3,15,21199.89112,0.10147,0.76185,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · KV cache,suggest a first diagnostic step for updates,3,15,18841.45888,0.10116,0.8442,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · KV cache,suggest a first diagnostic step for wifi,4,16,21104.76405,0.0955,0.80624,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · KV cache,suggest a first diagnostic step for dns,4,15,21167.26905,0.11223,0.77363,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · KV cache,suggest a first diagnostic step for memory,4,16,18141.26147,0.16891,0.99575,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · KV cache,suggest a first diagnostic step for printer,4,15,17941.70803,0.11837,0.89867,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · KV cache,suggest a first diagnostic step for storage,4,16,19974.91484,0.10283,0.85378,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · KV cache,suggest a first diagnostic step for audio,4,15,19233.83066,0.12115,0.84903,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · KV cache,suggest a first diagnostic step for keyboard,4,16,16708.5727,0.31196,1.2097,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · KV cache,suggest a first diagnostic step for display,4,15,22392.94174,0.11064,0.73584,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · KV cache,suggest a first diagnostic step for login,4,15,21082.39263,0.09222,0.75628,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · KV cache,suggest a first diagnostic step for browser,4,16,20984.1166,0.09302,0.80784,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · KV cache,suggest a first diagnostic step for battery,4,15,19808.36468,0.12999,0.83676,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · KV cache,suggest a first diagnostic step for updates,4,15,21808.85782,0.09175,0.73369,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · KV cache,suggest a first diagnostic step for wifi,5,16,18919.45625,0.0938,0.88664,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · KV cache,suggest a first diagnostic step for dns,5,15,19680.6602,0.08688,0.79824,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · KV cache,suggest a first diagnostic step for memory,5,16,21521.47502,0.1075,0.80448,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · KV cache,suggest a first diagnostic step for printer,5,15,18899.05894,0.10763,0.84841,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · KV cache,suggest a first diagnostic step for storage,5,16,19909.17765,0.12179,0.87521,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · KV cache,suggest a first diagnostic step for audio,5,15,20517.64554,0.10728,0.78962,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · KV cache,suggest a first diagnostic step for keyboard,5,16,20495.42918,0.2094,0.94127,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · KV cache,suggest a first diagnostic step for display,5,15,23415.07634,0.09681,0.69472,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · KV cache,suggest a first diagnostic step for login,5,15,19901.51593,0.11512,0.81859,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · KV cache,suggest a first diagnostic step for browser,5,16,15210.66196,0.11583,1.10198,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · KV cache,suggest a first diagnostic step for battery,5,15,18653.53769,0.1051,0.85563,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · KV cache,suggest a first diagnostic step for updates,5,15,22153.32275,0.09396,0.72592,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+INT8 · KV cache,suggest a first diagnostic step for wifi,1,16,18148.57878,0.11366,0.94017,50296,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT8 · KV cache,suggest a first diagnostic step for dns,1,15,14746.76513,0.12109,1.07045,50296,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT8 · KV cache,suggest a first diagnostic step for memory,1,16,19822.24075,0.10726,0.86399,50296,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT8 · KV cache,suggest a first diagnostic step for printer,1,15,21421.61077,0.09543,0.74897,50296,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT8 · KV cache,suggest a first diagnostic step for storage,1,16,19935.42583,0.09559,0.84802,50296,,,True,check free disk space and review large files with the user before removing any data.
+INT8 · KV cache,suggest a first diagnostic step for audio,1,15,19004.01324,0.10813,0.84481,50296,,,True,test sound through the default device and check the application volume before trying headphones.
+INT8 · KV cache,suggest a first diagnostic step for keyboard,1,16,19479.60875,0.09734,0.86737,50296,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT8 · KV cache,suggest a first diagnostic step for display,1,15,20466.01107,0.10411,0.78817,50296,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT8 · KV cache,suggest a first diagnostic step for login,1,15,14759.90057,0.15191,1.10043,50296,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT8 · KV cache,suggest a first diagnostic step for browser,1,16,18680.19736,0.09678,0.89977,50296,,,True,test the page in a private window and check whether an extension changes the result.
+INT8 · KV cache,suggest a first diagnostic step for battery,1,15,19416.8294,0.10228,0.8233,50296,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT8 · KV cache,suggest a first diagnostic step for updates,1,15,19191.98981,0.11286,0.84233,50296,,,True,record the update error code and check available storage before reviewing the installation log.
+INT8 · KV cache,suggest a first diagnostic step for wifi,2,16,20156.79297,0.09749,0.84166,50296,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT8 · KV cache,suggest a first diagnostic step for dns,2,15,21920.85826,0.11709,0.75575,50296,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT8 · KV cache,suggest a first diagnostic step for memory,2,16,19630.30572,0.10035,0.86447,50296,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT8 · KV cache,suggest a first diagnostic step for printer,2,15,20056.98691,0.09615,0.79417,50296,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT8 · KV cache,suggest a first diagnostic step for storage,2,16,17990.96674,0.10409,0.93784,50296,,,True,check free disk space and review large files with the user before removing any data.
+INT8 · KV cache,suggest a first diagnostic step for audio,2,15,18981.15273,0.1197,0.85727,50296,,,True,test sound through the default device and check the application volume before trying headphones.
+INT8 · KV cache,suggest a first diagnostic step for keyboard,2,16,20302.76842,0.11566,0.85447,50296,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT8 · KV cache,suggest a first diagnostic step for display,2,15,18991.96097,0.11503,0.85219,50296,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT8 · KV cache,suggest a first diagnostic step for login,2,15,16427.3553,0.10595,0.95819,50296,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT8 · KV cache,suggest a first diagnostic step for browser,2,16,18616.13833,0.10596,0.91171,50296,,,True,test the page in a private window and check whether an extension changes the result.
+INT8 · KV cache,suggest a first diagnostic step for battery,2,15,17343.12601,0.16311,0.97035,50296,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT8 · KV cache,suggest a first diagnostic step for updates,2,15,21936.5165,0.09914,0.73735,50296,,,True,record the update error code and check available storage before reviewing the installation log.
+INT8 · KV cache,suggest a first diagnostic step for wifi,3,16,18749.8916,0.11464,0.91465,50296,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT8 · KV cache,suggest a first diagnostic step for dns,3,15,19633.25432,0.09808,0.81115,50296,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT8 · KV cache,suggest a first diagnostic step for memory,3,16,18440.01471,0.10067,0.91411,50296,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT8 · KV cache,suggest a first diagnostic step for printer,3,15,18257.53955,0.12695,0.89376,50296,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT8 · KV cache,suggest a first diagnostic step for storage,3,16,20240.97215,0.09473,0.8358,50296,,,True,check free disk space and review large files with the user before removing any data.
+INT8 · KV cache,suggest a first diagnostic step for audio,3,15,20299.83583,0.09673,0.78639,50296,,,True,test sound through the default device and check the application volume before trying headphones.
+INT8 · KV cache,suggest a first diagnostic step for keyboard,3,16,17820.53915,0.10371,0.94544,50296,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT8 · KV cache,suggest a first diagnostic step for display,3,15,16764.42923,0.13826,0.97336,50296,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT8 · KV cache,suggest a first diagnostic step for login,3,15,20579.64027,0.1109,0.79118,50296,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT8 · KV cache,suggest a first diagnostic step for browser,3,16,19290.45216,0.09673,0.87432,50296,,,True,test the page in a private window and check whether an extension changes the result.
+INT8 · KV cache,suggest a first diagnostic step for battery,3,15,20033.49171,0.1207,0.81953,50296,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT8 · KV cache,suggest a first diagnostic step for updates,3,15,15680.52937,0.12547,1.01829,50296,,,True,record the update error code and check available storage before reviewing the installation log.
+INT8 · KV cache,suggest a first diagnostic step for wifi,4,16,16165.45233,0.11453,1.04244,50296,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT8 · KV cache,suggest a first diagnostic step for dns,4,15,14267.42687,0.13635,1.11761,50296,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT8 · KV cache,suggest a first diagnostic step for memory,4,16,17076.54161,0.11929,0.99769,50296,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT8 · KV cache,suggest a first diagnostic step for printer,4,15,20507.46829,0.09677,0.77944,50296,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT8 · KV cache,suggest a first diagnostic step for storage,4,16,19314.6269,0.12053,0.89715,50296,,,True,check free disk space and review large files with the user before removing any data.
+INT8 · KV cache,suggest a first diagnostic step for audio,4,15,16295.97684,0.11965,0.97876,50296,,,True,test sound through the default device and check the application volume before trying headphones.
+INT8 · KV cache,suggest a first diagnostic step for keyboard,4,16,18822.64955,0.10635,0.90326,50296,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT8 · KV cache,suggest a first diagnostic step for display,4,15,20993.13656,0.11405,0.78093,50296,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT8 · KV cache,suggest a first diagnostic step for login,4,15,17147.0888,0.09659,0.91305,50296,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT8 · KV cache,suggest a first diagnostic step for browser,4,16,16119.25021,0.10201,1.03257,50296,,,True,test the page in a private window and check whether an extension changes the result.
+INT8 · KV cache,suggest a first diagnostic step for battery,4,15,20159.06946,0.10089,0.79536,50296,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT8 · KV cache,suggest a first diagnostic step for updates,4,15,18014.323,0.107,0.88416,50296,,,True,record the update error code and check available storage before reviewing the installation log.
+INT8 · KV cache,suggest a first diagnostic step for wifi,5,16,20043.83587,0.11268,0.86104,50296,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT8 · KV cache,suggest a first diagnostic step for dns,5,15,20211.78705,0.1206,0.81327,50296,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT8 · KV cache,suggest a first diagnostic step for memory,5,16,19385.96256,0.09476,0.86852,50296,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT8 · KV cache,suggest a first diagnostic step for printer,5,15,19100.27799,0.10038,0.83335,50296,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT8 · KV cache,suggest a first diagnostic step for storage,5,16,18355.86516,0.10484,0.92202,50296,,,True,check free disk space and review large files with the user before removing any data.
+INT8 · KV cache,suggest a first diagnostic step for audio,5,15,22391.45094,0.0938,0.71904,50296,,,True,test sound through the default device and check the application volume before trying headphones.
+INT8 · KV cache,suggest a first diagnostic step for keyboard,5,16,21349.08042,0.10703,0.80964,50296,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT8 · KV cache,suggest a first diagnostic step for display,5,15,17337.43446,0.11282,0.92032,50296,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT8 · KV cache,suggest a first diagnostic step for login,5,15,17862.28624,0.18246,0.96624,50296,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT8 · KV cache,suggest a first diagnostic step for browser,5,16,20719.45904,0.09448,0.81844,50296,,,True,test the page in a private window and check whether an extension changes the result.
+INT8 · KV cache,suggest a first diagnostic step for battery,5,15,19344.19383,0.10044,0.82418,50296,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT8 · KV cache,suggest a first diagnostic step for updates,5,15,17594.67585,0.17006,0.96576,50296,,,True,record the update error code and check available storage before reviewing the installation log.
+INT4 · KV cache,suggest a first diagnostic step for wifi,1,16,16175.17717,0.11923,1.04657,39400,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT4 · KV cache,suggest a first diagnostic step for dns,1,15,19404.51696,0.114,0.83548,39400,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT4 · KV cache,suggest a first diagnostic step for memory,1,16,20100.55638,0.10774,0.85399,39400,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT4 · KV cache,suggest a first diagnostic step for printer,1,15,19024.93149,0.10422,0.84009,39400,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT4 · KV cache,suggest a first diagnostic step for storage,1,16,19019.92242,0.11431,0.90296,39400,,,True,check free disk space and review large files with the user before removing any data.
+INT4 · KV cache,suggest a first diagnostic step for audio,1,15,23090.84102,0.0912,0.6975,39400,,,True,test sound through the default device and check the application volume before trying headphones.
+INT4 · KV cache,suggest a first diagnostic step for keyboard,1,16,19286.07142,0.12007,0.89783,39400,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT4 · KV cache,suggest a first diagnostic step for display,1,15,20278.80459,0.09227,0.78264,39400,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT4 · KV cache,suggest a first diagnostic step for login,1,15,16107.54548,0.14871,1.01787,39400,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT4 · KV cache,suggest a first diagnostic step for browser,1,16,20985.12941,0.10268,0.81747,39400,,,True,test the page in a private window and check whether an extension changes the result.
+INT4 · KV cache,suggest a first diagnostic step for battery,1,15,17859.38952,0.10971,0.89361,39400,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT4 · KV cache,suggest a first diagnostic step for updates,1,15,19595.95931,0.10786,0.82229,39400,,,True,record the update error code and check available storage before reviewing the installation log.
+INT4 · KV cache,suggest a first diagnostic step for wifi,2,16,18266.17748,0.12719,0.94838,39400,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT4 · KV cache,suggest a first diagnostic step for dns,2,15,17112.5923,0.16057,0.97869,39400,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT4 · KV cache,suggest a first diagnostic step for memory,2,16,18810.37838,0.09133,0.88876,39400,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT4 · KV cache,suggest a first diagnostic step for printer,2,15,17732.38849,0.13494,0.92445,39400,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT4 · KV cache,suggest a first diagnostic step for storage,2,16,16896.9605,0.13302,1.02075,39400,,,True,check free disk space and review large files with the user before removing any data.
+INT4 · KV cache,suggest a first diagnostic step for audio,2,15,22379.51826,0.09996,0.72553,39400,,,True,test sound through the default device and check the application volume before trying headphones.
+INT4 · KV cache,suggest a first diagnostic step for keyboard,2,16,21919.40563,0.10331,0.78763,39400,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT4 · KV cache,suggest a first diagnostic step for display,2,15,21029.8624,0.09305,0.75877,39400,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT4 · KV cache,suggest a first diagnostic step for login,2,15,15710.05963,0.10773,0.99888,39400,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT4 · KV cache,suggest a first diagnostic step for browser,2,16,22625.13396,0.10254,0.76552,39400,,,True,test the page in a private window and check whether an extension changes the result.
+INT4 · KV cache,suggest a first diagnostic step for battery,2,15,19505.17122,0.09421,0.81197,39400,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT4 · KV cache,suggest a first diagnostic step for updates,2,15,22895.71981,0.09052,0.70199,39400,,,True,record the update error code and check available storage before reviewing the installation log.
+INT4 · KV cache,suggest a first diagnostic step for wifi,3,16,20170.88776,0.10623,0.84988,39400,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT4 · KV cache,suggest a first diagnostic step for dns,3,15,16946.11106,0.13012,0.95627,39400,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT4 · KV cache,suggest a first diagnostic step for memory,3,16,18959.52048,0.13824,0.9294,39400,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT4 · KV cache,suggest a first diagnostic step for printer,3,15,22827.7277,0.08948,0.70277,39400,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT4 · KV cache,suggest a first diagnostic step for storage,3,16,22007.1149,0.10643,0.78802,39400,,,True,check free disk space and review large files with the user before removing any data.
+INT4 · KV cache,suggest a first diagnostic step for audio,3,15,14105.64422,0.20304,1.19555,39400,,,True,test sound through the default device and check the application volume before trying headphones.
+INT4 · KV cache,suggest a first diagnostic step for keyboard,3,16,16801.42342,0.09478,0.98756,39400,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT4 · KV cache,suggest a first diagnostic step for display,3,15,22298.97228,0.09087,0.7187,39400,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT4 · KV cache,suggest a first diagnostic step for login,3,15,19555.60584,0.09759,0.8135,39400,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT4 · KV cache,suggest a first diagnostic step for browser,3,16,19269.68535,0.11869,0.89711,39400,,,True,test the page in a private window and check whether an extension changes the result.
+INT4 · KV cache,suggest a first diagnostic step for battery,3,15,18351.41685,0.10632,0.86921,39400,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT4 · KV cache,suggest a first diagnostic step for updates,3,15,22661.21583,0.092,0.7098,39400,,,True,record the update error code and check available storage before reviewing the installation log.
+INT4 · KV cache,suggest a first diagnostic step for wifi,4,16,19503.98442,0.11532,0.8844,39400,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT4 · KV cache,suggest a first diagnostic step for dns,4,15,16175.86867,0.17896,1.04445,39400,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT4 · KV cache,suggest a first diagnostic step for memory,4,16,20087.91812,0.1107,0.85742,39400,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT4 · KV cache,suggest a first diagnostic step for printer,4,15,18651.53716,0.151,0.90161,39400,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT4 · KV cache,suggest a first diagnostic step for storage,4,16,21634.12654,0.09278,0.78613,39400,,,True,check free disk space and review large files with the user before removing any data.
+INT4 · KV cache,suggest a first diagnostic step for audio,4,15,21134.8549,0.0904,0.75281,39400,,,True,test sound through the default device and check the application volume before trying headphones.
+INT4 · KV cache,suggest a first diagnostic step for keyboard,4,16,18697.63494,0.11501,0.91725,39400,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT4 · KV cache,suggest a first diagnostic step for display,4,15,20898.04497,0.14545,0.81537,39400,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT4 · KV cache,suggest a first diagnostic step for login,4,15,22803.14594,0.09541,0.70936,39400,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT4 · KV cache,suggest a first diagnostic step for browser,4,16,20330.78182,0.09904,0.83684,39400,,,True,test the page in a private window and check whether an extension changes the result.
+INT4 · KV cache,suggest a first diagnostic step for battery,4,15,18812.5233,0.12969,0.87388,39400,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT4 · KV cache,suggest a first diagnostic step for updates,4,15,18615.49268,0.11278,0.86485,39400,,,True,record the update error code and check available storage before reviewing the installation log.
+INT4 · KV cache,suggest a first diagnostic step for wifi,5,16,22065.17944,0.09239,0.77219,39400,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+INT4 · KV cache,suggest a first diagnostic step for dns,5,15,19712.39267,0.09125,0.80146,39400,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+INT4 · KV cache,suggest a first diagnostic step for memory,5,16,19372.35507,0.10058,0.87488,39400,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+INT4 · KV cache,suggest a first diagnostic step for printer,5,15,19613.05886,0.10389,0.8177,39400,,,True,check the printer status and inspect queued documents before sending a new test page.
+INT4 · KV cache,suggest a first diagnostic step for storage,5,16,18957.19623,0.10851,0.89977,39400,,,True,check free disk space and review large files with the user before removing any data.
+INT4 · KV cache,suggest a first diagnostic step for audio,5,15,19626.03983,0.09065,0.80399,39400,,,True,test sound through the default device and check the application volume before trying headphones.
+INT4 · KV cache,suggest a first diagnostic step for keyboard,5,16,11808.93846,0.11874,1.38897,39400,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+INT4 · KV cache,suggest a first diagnostic step for display,5,15,21075.0456,0.11309,0.77738,39400,,,True,check the selected video input and reconnect the display cable before testing another port.
+INT4 · KV cache,suggest a first diagnostic step for login,5,15,18894.89495,0.10832,0.84926,39400,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+INT4 · KV cache,suggest a first diagnostic step for browser,5,16,21437.38755,0.10689,0.8066,39400,,,True,test the page in a private window and check whether an extension changes the result.
+INT4 · KV cache,suggest a first diagnostic step for battery,5,15,16576.39193,0.09079,0.93537,39400,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+INT4 · KV cache,suggest a first diagnostic step for updates,5,15,22295.91376,0.09314,0.72106,39400,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · No cache,suggest a first diagnostic step for wifi,1,16,5769.50621,0.09405,2.69392,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · No cache,suggest a first diagnostic step for dns,1,15,5293.94787,0.11473,2.75926,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · No cache,suggest a first diagnostic step for memory,1,16,5918.72087,0.20104,2.73537,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · No cache,suggest a first diagnostic step for printer,1,15,5241.11516,0.10661,2.7778,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · No cache,suggest a first diagnostic step for storage,1,16,5445.90824,0.09873,2.85309,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · No cache,suggest a first diagnostic step for audio,1,15,5308.44305,0.09943,2.73674,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · No cache,suggest a first diagnostic step for keyboard,1,16,5634.23054,0.08932,2.75162,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · No cache,suggest a first diagnostic step for display,1,15,5355.92155,0.11819,2.73212,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · No cache,suggest a first diagnostic step for login,1,15,5864.11536,0.12781,2.51521,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · No cache,suggest a first diagnostic step for browser,1,16,5390.90121,0.11092,2.89339,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · No cache,suggest a first diagnostic step for battery,1,15,6004.17687,0.11248,2.44419,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · No cache,suggest a first diagnostic step for updates,1,15,5324.92705,0.10272,2.73186,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · No cache,suggest a first diagnostic step for wifi,2,16,6248.21926,0.09092,2.4916,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · No cache,suggest a first diagnostic step for dns,2,15,5284.28361,0.10418,2.75354,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · No cache,suggest a first diagnostic step for memory,2,16,5113.48289,0.10048,3.0339,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · No cache,suggest a first diagnostic step for printer,2,15,5469.87683,0.12627,2.68574,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · No cache,suggest a first diagnostic step for storage,2,16,5506.83662,0.10781,2.8317,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · No cache,suggest a first diagnostic step for audio,2,15,5361.78244,0.0999,2.71097,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · No cache,suggest a first diagnostic step for keyboard,2,16,5441.02155,0.11093,2.86776,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · No cache,suggest a first diagnostic step for display,2,15,5716.15426,0.13581,2.58501,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · No cache,suggest a first diagnostic step for login,2,15,4863.2675,0.0911,2.96982,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · No cache,suggest a first diagnostic step for browser,2,16,5564.77092,0.09335,2.78888,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · No cache,suggest a first diagnostic step for battery,2,15,6029.72525,0.09424,2.41607,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · No cache,suggest a first diagnostic step for updates,2,15,5086.11312,0.09562,2.84821,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · No cache,suggest a first diagnostic step for wifi,3,16,5625.07049,0.09806,2.76469,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · No cache,suggest a first diagnostic step for dns,3,15,5131.01473,0.10374,2.83224,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · No cache,suggest a first diagnostic step for memory,3,16,6050.28299,0.10393,2.58315,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · No cache,suggest a first diagnostic step for printer,3,15,5018.09651,0.11063,2.90053,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · No cache,suggest a first diagnostic step for storage,3,16,5429.25451,0.11803,2.88084,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · No cache,suggest a first diagnostic step for audio,3,15,5659.44883,0.10714,2.58088,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · No cache,suggest a first diagnostic step for keyboard,3,16,5894.95254,0.10567,2.65022,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · No cache,suggest a first diagnostic step for display,3,15,5019.54103,0.10158,2.89068,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · No cache,suggest a first diagnostic step for login,3,15,5553.15415,0.11584,2.63693,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · No cache,suggest a first diagnostic step for browser,3,16,5100.68692,0.1098,3.05058,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · No cache,suggest a first diagnostic step for battery,3,15,4841.60076,0.13471,3.02632,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · No cache,suggest a first diagnostic step for updates,3,15,5039.86443,0.10444,2.88229,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · No cache,suggest a first diagnostic step for wifi,4,16,5242.7782,0.13697,2.99805,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · No cache,suggest a first diagnostic step for dns,4,15,4623.54899,0.11757,3.14555,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · No cache,suggest a first diagnostic step for memory,4,16,5651.52952,0.13023,2.78438,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · No cache,suggest a first diagnostic step for printer,4,15,4985.89348,0.12054,2.92846,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · No cache,suggest a first diagnostic step for storage,4,16,5275.53597,0.10618,2.94949,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · No cache,suggest a first diagnostic step for audio,4,15,5680.05095,0.10835,2.57311,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · No cache,suggest a first diagnostic step for keyboard,4,16,5237.22056,0.10025,2.96436,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · No cache,suggest a first diagnostic step for display,4,15,5427.09046,0.09054,2.67019,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · No cache,suggest a first diagnostic step for login,4,15,5248.92241,0.14663,2.81384,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · No cache,suggest a first diagnostic step for browser,4,16,5408.59623,0.09993,2.8733,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · No cache,suggest a first diagnostic step for battery,4,15,5215.22925,0.10177,2.78622,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · No cache,suggest a first diagnostic step for updates,4,15,5335.14754,0.11559,2.7397,114048,,,True,record the update error code and check available storage before reviewing the installation log.
+FP32 · No cache,suggest a first diagnostic step for wifi,5,16,5102.99893,0.10964,3.04909,114048,,,True,check the wireless adapter and confirm the correct network is selected before testing connectivity again.
+FP32 · No cache,suggest a first diagnostic step for dns,5,15,5418.19805,0.09611,2.68,114048,,,True,compare a domain lookup with direct address connectivity and check the configured name server.
+FP32 · No cache,suggest a first diagnostic step for memory,5,16,6033.38362,0.15576,2.64192,114048,,,True,sort running applications by memory use and check whether usage grows during a repeatable task.
+FP32 · No cache,suggest a first diagnostic step for printer,5,15,5320.10199,0.11676,2.74829,114048,,,True,check the printer status and inspect queued documents before sending a new test page.
+FP32 · No cache,suggest a first diagnostic step for storage,5,16,5997.56499,0.09287,2.59388,114048,,,True,check free disk space and review large files with the user before removing any data.
+FP32 · No cache,suggest a first diagnostic step for audio,5,15,5178.30427,0.10135,2.80494,114048,,,True,test sound through the default device and check the application volume before trying headphones.
+FP32 · No cache,suggest a first diagnostic step for keyboard,5,16,5156.59682,0.10004,3.00893,114048,,,True,check the keyboard layout and test input in a second application to isolate the issue.
+FP32 · No cache,suggest a first diagnostic step for display,5,15,5317.37993,0.08996,2.72284,114048,,,True,check the selected video input and reconnect the display cable before testing another port.
+FP32 · No cache,suggest a first diagnostic step for login,5,15,5343.89771,0.09893,2.71874,114048,,,True,verify the account name and keyboard layout then follow the approved identity verification procedure.
+FP32 · No cache,suggest a first diagnostic step for browser,5,16,5454.24473,0.09858,2.84873,114048,,,True,test the page in a private window and check whether an extension changes the result.
+FP32 · No cache,suggest a first diagnostic step for battery,5,15,4972.22767,0.11838,2.93402,114048,,,True,check the charging cable and inspect battery health before comparing power use across applications.
+FP32 · No cache,suggest a first diagnostic step for updates,5,15,5198.93613,0.11465,2.8075,114048,,,True,record the update error code and check available storage before reviewing the installation log.

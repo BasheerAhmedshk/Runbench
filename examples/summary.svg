@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="405" viewBox="0 0 1100 405" role="img" aria-label="DeskMini CPU results. Cached FP32 achieved 19808 tokens per second, versus 5350 uncached.">
+<rect width="1100" height="405" rx="15" fill="#14151a"/>
+<g font-family="Arial, sans-serif" fill="#eeeef4">
+<path fill="#ff8752" transform="translate(39 37)" d="M1 27 12 5h6L7 27zm9 0L21 5h6L16 27zm9 0L30 5h6L25 27z"/>
+<text x="90" y="64" font-size="33" font-weight="bold">Runbench</text>
+<text x="1055" y="61" fill="#b6bac8" text-anchor="end" font-size="19">DeskMini  /  CPU  /  240 samples</text>
+<path d="M40 95H1060" stroke="#363841"/>
+<g fill="#b6bac8" font-size="18"><text x="42" y="132">Configuration</text><text x="268" y="132">Median decode speed (tokens/s)</text><text x="795" y="132">Weight storage (KiB)</text></g>
+<text x="42" y="176" font-size="19">FP32 · KV cache</text>
+<rect x="268" y="163" width="385" height="12" rx="6" fill="#30313b"/><rect x="268" y="163" width="331.56" height="12" rx="6" fill="#ff8752"/><text x="667" y="176" font-size="18" font-family="monospace">19,808</text>
+<rect x="795" y="163" width="175" height="12" rx="6" fill="#30313b"/><rect x="795" y="163" width="169.48" height="12" rx="6" fill="#ff8752"/><text x="984" y="176" font-size="18" font-family="monospace">111.4</text>
+<text x="42" y="224" font-size="19">INT8 · KV cache</text>
+<rect x="268" y="211" width="385" height="12" rx="6" fill="#30313b"/><rect x="268" y="211" width="320.49" height="12" rx="6" fill="#63c6fc"/><text x="667" y="224" font-size="18" font-family="monospace">19,146</text>
+<rect x="795" y="211" width="175" height="12" rx="6" fill="#30313b"/><rect x="795" y="211" width="74.74" height="12" rx="6" fill="#63c6fc"/><text x="984" y="224" font-size="18" font-family="monospace">49.1</text>
+<text x="42" y="272" font-size="19">INT4 · KV cache</text>
+<rect x="268" y="259" width="385" height="12" rx="6" fill="#30313b"/><rect x="268" y="259" width="326.49" height="12" rx="6" fill="#b197fc"/><text x="667" y="272" font-size="18" font-family="monospace">19,505</text>
+<rect x="795" y="259" width="175" height="12" rx="6" fill="#30313b"/><rect x="795" y="259" width="58.55" height="12" rx="6" fill="#b197fc"/><text x="984" y="272" font-size="18" font-family="monospace">38.5</text>
+<text x="42" y="320" font-size="19">FP32 · No cache</text>
+<rect x="268" y="307" width="385" height="12" rx="6" fill="#30313b"/><rect x="268" y="307" width="89.55" height="12" rx="6" fill="#5dd9af"/><text x="667" y="320" font-size="18" font-family="monospace">5,350</text>
+<rect x="795" y="307" width="175" height="12" rx="6" fill="#30313b"/><rect x="795" y="307" width="169.48" height="12" rx="6" fill="#5dd9af"/><text x="984" y="320" font-size="18" font-family="monospace">111.4</text>
+<text x="42" y="375" font-size="17" fill="#b6bac8">Single-threaded Node.js · 28,512 parameters · 12 training prompts · 5 trials · 8 generations per sample</text></g></svg>

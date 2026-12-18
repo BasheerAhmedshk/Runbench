@@ -1,0 +1,104 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Single-user Runbench CPU worker. Access via Systems Manager port forwarding.
+Parameters:
+  Network:
+    Type: AWS::EC2::VPC::Id
+  PrivateSubnet:
+    Type: AWS::EC2::Subnet::Id
+    Description: Private subnet with outbound internet via NAT and working DNS
+  LinuxImage:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64
+  WorkerType:
+    Type: String
+    Default: m6i.large
+    AllowedValues: [m6i.large, m6i.xlarge, m6i.2xlarge]
+  SourceCommit:
+    Type: String
+    AllowedPattern: "[0-9a-f]{40}"
+    Description: Full reviewed GitHub commit SHA with Runbench at the repository root
+Resources:
+  WorkerGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: No inbound ports
+      VpcId: !Ref Network
+      SecurityGroupEgress:
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          CidrIp: 0.0.0.0/0
+        - IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          CidrIp: 0.0.0.0/0
+  SessionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ec2.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub arn:${AWS::Partition}:iam::aws:policy/AmazonSSMManagedInstanceCore
+  Profile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref SessionRole]
+  Worker:
+    Type: AWS::EC2::Instance
+    Properties:
+      InstanceType: !Ref WorkerType
+      ImageId: !Ref LinuxImage
+      IamInstanceProfile: !Ref Profile
+      NetworkInterfaces:
+        - DeviceIndex: "0"
+          AssociatePublicIpAddress: false
+          SubnetId: !Ref PrivateSubnet
+          GroupSet: [!Ref WorkerGroup]
+      MetadataOptions:
+        HttpTokens: required
+        HttpPutResponseHopLimit: 1
+      BlockDeviceMappings:
+        - DeviceName: /dev/xvda
+          Ebs:
+            VolumeSize: 40
+            VolumeType: gp3
+            Encrypted: true
+            DeleteOnTermination: true
+      Tags:
+        - Key: Name
+          Value: Runbench
+      UserData:
+        Fn::Base64: !Sub |
+          #!/bin/bash
+          set -euo pipefail
+          dnf install -y docker git
+          systemctl enable --now docker amazon-ssm-agent
+          mkdir -p /opt/runbench-source
+          cd /opt/runbench-source
+          git init
+          git fetch --depth=1 https://github.com/BasheerAhmedshk/Runbench.git ${SourceCommit}
+          git checkout --detach FETCH_HEAD
+          test -f Dockerfile && test -f web/index.html
+          docker network create bench
+          docker build -t runbench:local .
+          docker run -d --name ollama --restart unless-stopped --network bench \
+            -v weights:/root/.ollama -e OLLAMA_NO_CLOUD=1 ollama/ollama:latest
+          docker run -d --name dashboard --restart unless-stopped --network bench \
+            -p 127.0.0.1:8000:8000 -v reports:/results \
+            -e OLLAMA_URL=http://ollama:11434 runbench:local
+          for i in {1..40}; do
+            if docker exec ollama ollama list; then break; fi
+            sleep 3
+          done
+          docker exec ollama ollama pull qwen2.5:0.5b
+Outputs:
+  InstanceId:
+    Value: !Ref Worker
+  Connect:
+    Value: !Sub >-
+      aws ssm start-session --region ${AWS::Region} --target ${Worker} --document-name AWS-StartPortForwardingSession --parameters '{"portNumber":["8000"],"localPortNumber":["8000"]}'

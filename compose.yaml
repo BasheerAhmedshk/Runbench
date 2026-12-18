@@ -1,0 +1,21 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - weights:/root/.ollama
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    restart: unless-stopped
+  dashboard:
+    build: .
+    depends_on: [ollama]
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      OLLAMA_URL: http://ollama:11434
+    volumes:
+      - reports:/results
+    restart: unless-stopped
+volumes:
+  weights:
+  reports:
